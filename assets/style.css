@@ -359,23 +359,25 @@ body[data-page="1"] .blurpanel{opacity:var(--panel-op)}
   .pill{padding:16px 30px;font-size:clamp(15px,1.15vw,18px)}
 
   /* Home */
+  .char{height:180dvh}
   .s0 .copy{left:7vw;right:auto;bottom:auto;top:46%;transform:translateY(-50%);max-width:44vw}
   .title{font-size:clamp(60px,6.4vw,112px);margin-bottom:24px}
   .sub{font-size:clamp(16px,1.4vw,22px);margin-bottom:34px}
-  body[data-page="0"] .char{transform:translate(-50%,-50%) translate(16.67vw,28vh) scale(1.55)}
+  body[data-page="0"] .char{transform:translate(-50%,-50%) translate(16.67vw,28vh) scale(.7406)}
 
   /* Profile: Rule of Thirds (karakter di sepertiga kiri, teks & menu mengisi sisi kanan) */
-  body[data-page="1"] .char{transform:translate(-50%,-50%) translate(-16.67vw,24dvh) scale(1.88)}
-  .s1-body{left:52%;right:6vw;top:51%;transform:translateY(-50%);width:auto}
-  .about{font-size:clamp(15px,1.25vw,20px)}
+  body[data-page="1"] .char{transform:translate(-50%,-50%) translate(-16.67vw,24dvh) scale(.8982)}
+  .s1-body{left:52%;right:6vw;top:calc(50% + 9px);transform:translateY(-50%);width:auto}
+  .s1 .about{font-size:clamp(13px,min(1.1vw,2dvh),18px)}
   .h2{font-size:clamp(44px,4.8vw,78px);margin:14px 0 18px}
-  .sub2{font-size:clamp(15px,1.3vw,21px)}
-  .cards{margin-top:26px;gap:12px}
-  .card{padding:15px 18px;gap:14px;border-radius:16px}
-  .ico{flex:0 0 40px;height:40px;border-radius:11px}
-  .ico svg{width:20px;height:20px}
-  .ct b{font-size:clamp(15px,1.2vw,19px)}
-  .ct small{font-size:clamp(12px,.95vw,15px)}
+  .s1 .h2{font-size:clamp(32px,min(4.2vw,6.2dvh),64px);margin:clamp(8px,1.2dvh,14px) 0 clamp(10px,1.5dvh,16px)}
+  .s1 .sub2{font-size:clamp(13px,min(1.15vw,2.1dvh),18px)}
+  .s1 .cards{margin-top:clamp(14px,2.2dvh,24px);gap:clamp(7px,1dvh,11px)}
+  .s1 .card{padding:clamp(9px,1.4dvh,14px) 16px;gap:12px;border-radius:14px}
+  .s1 .ico{flex:0 0 clamp(30px,4.2dvh,38px);height:clamp(30px,4.2dvh,38px);border-radius:10px}
+  .s1 .ico svg{width:18px;height:18px}
+  .s1 .ct b{font-size:clamp(13px,min(1.05vw,1.9dvh),17px)}
+  .s1 .ct small{font-size:clamp(11px,min(.85vw,1.5dvh),14px)}
 
   /* Gallery: Y di tengah vertikal, X tetap rata kiri, ukuran tetap besar */
   .scroll3{
@@ -390,5 +392,5 @@ body[data-page="1"] .blurpanel{opacity:var(--panel-op)}
   .panel{grid-template-columns:repeat(5,1fr);gap:16px}
   .see-wrap{margin-top:24px}
   .see{font-size:clamp(14px,1.1vw,17px)}
-  body[data-page="2"] .char{transform:translate(-50%,-50%) translate(28vw,16vh) scale(1.25)}
+  body[data-page="2"] .char{transform:translate(-50%,-50%) translate(28vw,16vh) scale(.5972)}
 }

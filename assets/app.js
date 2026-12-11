@@ -89,7 +89,7 @@
     blurT = setTimeout(function () {
       stage.classList.remove('cam');
       track.classList.remove('cam');
-    }, 900);
+    }, 1350);
   }
 
   /* ---------- Teks footer: ganti dengan animasi angka (tanpa ikut kamera) ---------- */

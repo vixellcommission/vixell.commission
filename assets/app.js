@@ -124,14 +124,14 @@
     }
 
     var sl = e.target.closest('.slot');
-    if (sl) sl.classList.add('on');
+    if (sl) sl.classList.toggle('on');
   });
 
   document.addEventListener('keydown', function (e) {
     var sl = e.target.closest && e.target.closest('.slot');
     if (sl && (e.key === 'Enter' || e.key === ' ')) {
       e.preventDefault();
-      sl.classList.add('on');
+      sl.classList.toggle('on');
       return;
     }
     if (e.key === 'ArrowRight') go(cur + 1);

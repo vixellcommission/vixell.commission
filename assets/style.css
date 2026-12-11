@@ -184,7 +184,7 @@ body.noanim .play .i-play{display:block}
 .cta svg{transition:transform .4s var(--ease-out)}
 
 /* ===== HALAMAN 2: PROFILE ===== */
-.s1 .intro{position:absolute;left:50%;right:18px;top:14dvh}
+.s1-body{position:absolute;left:50%;right:18px;top:14dvh}
 .about{
   display:flex;align-items:center;gap:10px;
   margin:0;font-size:14px;color:var(--ink2);
@@ -199,7 +199,7 @@ body.noanim .play .i-play{display:block}
 .sub2{margin:0;font-size:13px;line-height:1.5;color:var(--ink2)}
 
 .cards{
-  position:absolute;left:50%;right:18px;bottom:calc(var(--bar) + 12px);
+  margin-top:20px;
   display:grid;gap:8px;
 }
 .card{
@@ -345,3 +345,50 @@ body.noanim *,body.noanim *::before,body.noanim *::after{
 }
 /* fade in 0 → --panel-op saat slide profil (.s1) aktif; fade out saat pindah */
 body[data-page="1"] .blurpanel{opacity:var(--panel-op)}
+
+/* ===== VERSI PC / LAYAR LEBAR (mobile < 768px tetap utuh) ===== */
+@media (min-width:768px){
+  .top{
+    padding:calc(env(safe-area-inset-top,0px) + 24px) 72px 0;
+    height:calc(env(safe-area-inset-top,0px) + 92px);
+  }
+  .nav{gap:10px}
+  .navi{font-size:clamp(15px,1.15vw,19px);padding:10px 22px}
+  .play{width:44px;height:44px;right:28px;top:calc(env(safe-area-inset-top,0px) + 22px)}
+  .play svg{width:24px;height:24px}
+  .pill{padding:16px 30px;font-size:clamp(15px,1.15vw,18px)}
+
+  /* Home */
+  .s0 .copy{left:7vw;right:auto;bottom:auto;top:46%;transform:translateY(-50%);max-width:44vw}
+  .title{font-size:clamp(60px,6.4vw,112px);margin-bottom:24px}
+  .sub{font-size:clamp(16px,1.4vw,22px);margin-bottom:34px}
+  body[data-page="0"] .char{transform:translate(-50%,-50%) translate(16.67vw,28vh) scale(1.55)}
+
+  /* Profile: Rule of Thirds (karakter di sepertiga kiri, teks & menu mengisi sisi kanan) */
+  body[data-page="1"] .char{transform:translate(-50%,-50%) translate(-16.67vw,24dvh) scale(1.88)}
+  .s1-body{left:52%;right:6vw;top:51%;transform:translateY(-50%);width:auto}
+  .about{font-size:clamp(15px,1.25vw,20px)}
+  .h2{font-size:clamp(44px,4.8vw,78px);margin:14px 0 18px}
+  .sub2{font-size:clamp(15px,1.3vw,21px)}
+  .cards{margin-top:26px;gap:12px}
+  .card{padding:15px 18px;gap:14px;border-radius:16px}
+  .ico{flex:0 0 40px;height:40px;border-radius:11px}
+  .ico svg{width:20px;height:20px}
+  .ct b{font-size:clamp(15px,1.2vw,19px)}
+  .ct small{font-size:clamp(12px,.95vw,15px)}
+
+  /* Gallery: Y di tengah vertikal, X tetap rata kiri, ukuran tetap besar */
+  .scroll3{
+    padding:calc(env(safe-area-inset-top,0px) + 108px) 6vw calc(var(--bar) + 32px);
+    display:flex;flex-direction:column;justify-content:center;
+  }
+  .intro3,.chips,.grid-wrap{width:100%;max-width:clamp(720px,64vw,1060px);margin-left:0;margin-right:0}
+  .sub3{font-size:clamp(15px,1.3vw,20px)}
+  .chips{margin:26px 0 0;padding:0;gap:10px}
+  .chip{padding:10px 20px;font-size:clamp(13px,1vw,16px)}
+  .grid-wrap{margin-top:24px}
+  .panel{grid-template-columns:repeat(5,1fr);gap:16px}
+  .see-wrap{margin-top:24px}
+  .see{font-size:clamp(14px,1.1vw,17px)}
+  body[data-page="2"] .char{transform:translate(-50%,-50%) translate(28vw,16vh) scale(1.25)}
+}
